@@ -76,7 +76,7 @@ public static readonly MyConstClass MY_CONST_OBJECT = new MyConstClass();
      South
  }
 ```   
-### `private` 멤버 변수   
+### 멤버 변수   
 - `m`을 붙인다.   
 ```c#   
  public class Employee
