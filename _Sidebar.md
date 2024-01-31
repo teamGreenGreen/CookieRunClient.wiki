@@ -1,12 +1,10 @@
 # Home
-
-***
-[Home]
+[[Home]]
 # Data model
-
-***
-[Data model]
+[[Client]]
+[[ServerChat]]
+[[GaimServer]]
+[[APIServer]]
 # Settings
-
-***
-[Version]
+[[Version]]
+[[Coding Convention]]
