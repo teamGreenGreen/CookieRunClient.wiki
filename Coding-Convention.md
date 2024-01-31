@@ -40,11 +40,11 @@ public static readonly MyConstClass MY_CONST_OBJECT = new MyConstClass();
 ```c#
  public class Account
  {
-     private readonly string mPassword;
+     private readonly string Password;
     
      public Account(string password)
      {
-         mPassword = password;
+         Password = password;
      }
  }
 ```   
@@ -52,7 +52,7 @@ public static readonly MyConstClass MY_CONST_OBJECT = new MyConstClass();
 - `b`를 붙인다.   
 ```c#
  bool bFired;			    // 지역변수
- private bool mbFired;		// private 멤버변수
+ private bool bFired;		// private 멤버변수
 ```   
 ### 부울 프로퍼티
 - `Is`,`Has`,`Can`,`Sould` 중 하나를 붙인다.   
@@ -75,23 +75,14 @@ public static readonly MyConstClass MY_CONST_OBJECT = new MyConstClass();
      North,
      South
  }
-```   
-### 멤버 변수   
-- `m`을 붙인다.   
-```c#   
- public class Employee
- {
-     public int DepartmentID { get; set; }
-     private int mAge;
- }
-```   
+```      
 ### getter, setter   
 - getter와 setter대신 프로퍼티 사용   
 + 틀린 방식:   
 ```c#
  public class Employee
  {
-     private string mName;
+     private string Name;
      public string GetName();
      public string SetName(string name);
  }
