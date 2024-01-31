@@ -2,12 +2,14 @@
 https://learn.microsoft.com/ko-kr/dotnet/csharp/fundamentals/coding-style/coding-conventions   
 https://docs.popekim.com/ko/coding-standards/pocu-csharp   
 
-### 클래스와 구조체의 이름은 파스칼 표기법   
+### 클래스, 구조체 이름   
+- 파스칼 표기법   
 ```c#
 class PlayerManager;
 struct PlayerData;
 ```   
-### 지역 변수, 함수의 매개 변수 이름은 카멜 표기법   
+### 지역 변수, 함수의 매개 변수 이름   
+- 카멜 표기법   
 ```c#   
 public void SomeMethod(int someParameter)
 {
@@ -15,6 +17,52 @@ public void SomeMethod(int someParameter)
     int id;
 }
 ```   
+### 대부분의 메서드   
+- 파스칼 표기법   
+```c#
+public uint GetAge()
+{
+    // 함수 구현부...
+}
+```   
+### public 메서드가 아닌 경우   
+- 카멜 표기법   
+```c#
+private uint getAge()
+{
+    // 함수 구현부...
+}
+```   
+### 상수   
+- 상수의 이름은 대문자로, 밑줄로 단어 분리   
+```c#
+const int SOME_CONSTANT = 1;
+```   
+### 상수로 사용하는 개체형 변수   
+- `static readonly` 사용   
+```c#
+public static readonly MyConstClass MY_CONST_OBJECT = new MyConstClass();
+```   
+### 초기화 후 값이 변하지 않는 변수   
+- `readonly` 선언   
+```c#
+ public class Account
+ {
+     private readonly string mPassword;
+    
+     public Account(string password)
+     {
+         mPassword = password;
+     }
+ }
+```   
+### 부울 변수   
+- `b`를 붙인다   
+```c#
+ bool bFired;			    // 지역변수
+ private bool mbFired;		// private 멤버변수
+```   
+
 ### 문자열 데이터   
 - 짧은 문자열을 연결할 때는 문자열 보간($) 사용   
 ```c#
