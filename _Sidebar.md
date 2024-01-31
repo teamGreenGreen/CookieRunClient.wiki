@@ -3,7 +3,7 @@
 # Data model
 - [[Client]]
 - [[ServerChat]]
-- [[GaimServer]]
+- [[GameServer]]
 - [[APIServer]]
 # Settings
 - [[Version]]
