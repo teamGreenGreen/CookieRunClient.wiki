@@ -6,6 +6,6 @@
 - [[GameServer]]
 - [[APIServer]]
 # Settings
-- [[Version]]
+- [[Unity Settings]]
 - [[Coding Convention]]
 - [[Branch]]
