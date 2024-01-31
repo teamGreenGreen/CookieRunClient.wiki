@@ -57,12 +57,82 @@ public static readonly MyConstClass MY_CONST_OBJECT = new MyConstClass();
  }
 ```   
 ### 부울 변수   
-- `b`를 붙인다   
+- `b`를 붙인다.   
 ```c#
  bool bFired;			    // 지역변수
  private bool mbFired;		// private 멤버변수
 ```   
-
+### 부울 프로퍼티
+- `Is`,`Has`,`Can`,`Sould` 중 하나를 붙인다.   
+```c#
+ public bool IsFired { get; private set; }
+ public bool HasChild { get; private set; }
+ public bool CanModal { get; private set; }
+ public bool ShouldRedirect { get; private set; }
+```   
+### 인터페이스   
+- `I`를 붙인다.   
+```c#
+ interface ISomeInterface;
+```   
+### 열거형   
+- `E`를 붙인다.   
+```c#
+ public enum EDirection
+ {
+     North,
+     South
+ }
+```   
+### 구조체
+- `S`를 붙인다.   
+```c#
+ public struct SUserID;
+```
+### `private` 멤버 변수   
+- `m`을 붙인다.   
+```c#   
+ public class Employee
+ {
+     public int DepartmentID { get; set; }
+     private int mAge;
+ }
+```   
+### getter, setter   
+- getter와 setter대신 프로퍼티 사용   
++ 틀린 방식:   
+```c#
+ public class Employee
+ {
+     private string mName;
+     public string GetName();
+     public string SetName(string name);
+ }
+```   
++ 올바른 방식:
+```c#
+ public class Employee
+ {
+     public string Name { get; set; }
+ }
+```   
+### float   
+- double이 반드시 `f`를 붙여준다.   
+```c#
+float f = 0.5F;
+```   
+### switch   
+- 언제나 `default:` 케이스 넣는다.   
+```c#
+ switch (number)
+ {
+     case 0:
+         ... 
+         break;
+     default:
+         break;
+ }
+```   
 ### 문자열 데이터   
 - 짧은 문자열을 연결할 때는 문자열 보간($) 사용   
 ```c#
