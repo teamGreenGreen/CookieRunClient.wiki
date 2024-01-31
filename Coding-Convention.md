@@ -76,11 +76,6 @@ public static readonly MyConstClass MY_CONST_OBJECT = new MyConstClass();
      South
  }
 ```   
-### 구조체
-- `S`를 붙인다.   
-```c#
- public struct SUserID;
-```
 ### `private` 멤버 변수   
 - `m`을 붙인다.   
 ```c#   
