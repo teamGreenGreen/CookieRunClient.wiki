@@ -4,10 +4,10 @@ https://docs.popekim.com/ko/coding-standards/pocu-csharp
 
 ### 배열   
 - 선언 줄에서 배열을 초기화할 때는 간결한 구문 사용   
-```cs
+```c#
 string[] vowels1 = { "a", "e", "i", "o", "u" };
 ```   
 - 명시적 인스턴스화를 사용하는 경우 `var` 사용 가능   
-```cs
+```c#
 var vowels2 = new string[] { "a", "e", "i", "o", "u" };
 ```   
