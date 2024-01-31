@@ -109,7 +109,7 @@ public static readonly MyConstClass MY_CONST_OBJECT = new MyConstClass();
  }
 ```   
 ### float   
-- double이 반드시 `f`를 붙여준다.   
+- double이 아닐경우 반드시 `f`를 붙여준다.   
 ```c#
 float f = 0.5F;
 ```   
