@@ -2,7 +2,7 @@ Client 모델
 
 
 ----- Test ----- <br>
-[맵, 젤리 코드 설명]
+[맵, 젤리 코드 설명] <br>
 (1) 프리팹 생성
 - Objects.csv 파일을 읽어와 프리팹 생성
 - 해당 프리팹에 속성값 부여(ID, NAME, TYPE, ScorePoint, JellyPoint)
@@ -22,6 +22,6 @@ Client 모델
 (5) SingleMap.csv를 읽어서 맵 생성
 - csv에 저장된 내용(ID, x, y) 값을 바탕으로 Instantiate() 호출하여 맵 생성
 
-[결론]
-테스트 씬에 맵을 만들고 해당 오브젝트들의 ID, Transform 정보를 csv에 저장한다.
+[결론] <br>
+테스트 씬에 맵을 만들고 해당 오브젝트들의 ID, Transform 정보를 csv에 저장한다. <br>
 테스트 씬이 완성되면 제거 또는 패키징 시 제외하고 실제 플레이 할 맵은 csv 파일을 읽어서 만든다.
