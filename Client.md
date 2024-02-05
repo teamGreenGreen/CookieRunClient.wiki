@@ -4,7 +4,7 @@
 - 해당 프리팹에 속성값 부여(ID, NAME, TYPE, ScorePoint, JellyPoint)
 - 속성에 변경 사항이 생기면 프리팹을 수정할 필요 없이 csv 파일만 수정하면 됨
 
-### Dictionary 자료구
+### Dictionary 자료구조
 - 만들어진 프리팹들을 통해 화면을 그리기 위해서는 매번 csv에서 찾아오는 것 보다 Dictionary에 저장하는 것이 효율적이라 생각함
 - Resources/Obj에 저장된 프리팹들을 가져와 Dictionary에 ID와 GameObject 저장
 - 이 때, 에디터 내에서 생성한 여러 프리팹을 합쳐 만든 프리팹도 함께 저장 (준철님의 미리 만들어 놓고 쓰기 의견 반영)
