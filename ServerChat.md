@@ -1,1 +1,0 @@
-ServerChat 모델
