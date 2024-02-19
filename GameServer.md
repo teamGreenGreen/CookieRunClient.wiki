@@ -1,1 +1,0 @@
-GameServer 모델
