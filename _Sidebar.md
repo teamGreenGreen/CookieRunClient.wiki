@@ -3,7 +3,6 @@
 - [[Todo]]
 # Data model
 - [[Client]]
-- [[GameServer]]
 # Settings
 - [[Unity Settings]]
 - [[Coding Convention]]
